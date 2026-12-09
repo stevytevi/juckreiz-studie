@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Impressum · Interviewstudie Juckreiz</title>
+<link rel="stylesheet" href="assets/stil.css">
+<link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<style>
+  body { margin: 0; background: var(--papier); font-size: 18px; line-height: 1.6; }
+  a { color: var(--gruen-text); text-underline-offset: .15em; }
+  a:focus-visible { outline: 3px solid var(--navy); outline-offset: 2px; }
+  .rahmen { max-width: 980px; margin: 0 auto; padding: 0 20px; }
+  .kopf .rahmen { display: flex; justify-content: space-between; align-items: center; padding-top: 18px; padding-bottom: 6px; }
+  .kopf .kit { height: 46px; }
+  .kopf .ipek { height: 40px; }
+  .kopf a { display: block; line-height: 0; }
+  main .rahmen { max-width: 760px; padding-top: 20px; padding-bottom: 56px; }
+  h1 { font-size: clamp(32px, 5vw, 44px); line-height: 1.1; margin: 14px 0 6px; }
+  h2 { font-size: 22px; margin: 32px 0 8px; }
+  .hinweis { color: var(--grau); font-size: 16px; margin-top: 0; }
+  footer.fuss { background: var(--navy); color: #DDE5EC; padding: 26px 0; font-size: 15px; }
+  footer.fuss .rahmen { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+  footer.fuss a { color: var(--weiss); margin-left: 18px; }
+  footer.fuss a:first-child { margin-left: 0; }
+  footer.fuss .traeger a { margin-left: 0; }
+  @media (max-width: 720px) { .kopf .kit { height: 36px; } .kopf .ipek { height: 30px; } }
+</style>
+</head>
+<body>
+
+<header class="kopf">
+  <div class="rahmen">
+    <a href="https://www.kit.edu/" target="_blank" rel="noopener"><img class="kit" src="assets/kit_logo.svg" alt="Karlsruher Institut für Technologie (KIT)"></a>
+    <a href="https://www.ipek.kit.edu/" target="_blank" rel="noopener"><img class="ipek" src="assets/ipek_logo.png" alt="IPEK – Institut für Produktentwicklung am KIT"></a>
+  </div>
+</header>
+
+<main>
+  <div class="rahmen">
+    <p><a href="index.html">← Zur Studienseite</a></p>
+    <h1>Impressum</h1>
+    <p class="hinweis">Angaben nach § 18 Abs. 1 Medienstaatsvertrag (MStV)</p>
+
+    <p><b data-k="name"></b><br><span data-k="anschrift"></span></p>
+    <p>E-Mail: <a data-k="email" data-link="mailto"></a><br>Telefon: <a data-k="telefon" data-link="tel"></a></p>
+
+    <h2>Über diese Webseite</h2>
+    <p>Diese Webseite informiert über eine Interviewstudie, die ich im Rahmen meiner Masterarbeit am Institut für Produktentwicklung (IPEK) des Karlsruher Instituts für Technologie (KIT) durchführe.</p>
+    <p>Ansprechperson: <span data-k="betreuung_name"></span>, <span data-k="betreuung_rolle"></span>, <a data-k="betreuung_email" data-link="mailto"></a></p>
+  </div>
+</main>
+
+<footer class="fuss">
+  <div class="rahmen">
+    <span class="traeger"><a href="https://www.kit.edu/" target="_blank" rel="noopener">Karlsruher Institut für Technologie (KIT)</a> · <a href="https://www.ipek.kit.edu/" target="_blank" rel="noopener">Institut für Produktentwicklung (IPEK)</a></span>
+    <span><a data-href="datenschutz_url">Datenschutz</a><a data-href="impressum_url">Impressum</a></span>
+  </div>
+</footer>
+
+<script src="assets/kontakt.js"></script>
+<script src="assets/fuellen.js"></script>
+</body>
+</html>

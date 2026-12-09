@@ -1,0 +1,57 @@
+@font-face { font-family: "Atkinson Hyperlegible"; src: url("atkinson-hyperlegible-latin-400-normal.woff2") format("woff2"); font-weight: 400; font-style: normal; }
+@font-face { font-family: "Atkinson Hyperlegible"; src: url("atkinson-hyperlegible-latin-700-normal.woff2") format("woff2"); font-weight: 700; font-style: normal; }
+@font-face { font-family: "Atkinson Hyperlegible"; src: url("atkinson-hyperlegible-latin-400-italic.woff2") format("woff2"); font-weight: 400; font-style: italic; }
+
+:root {
+  --ink: #1E2B38;
+  --navy: #0B2F55;
+  --gruen: #009682;
+  --gruen-text: #00735F;
+  --gruen-hell: #DCEFE9;
+  --salbei: #BFDCCF;
+  --sand: #FBF5EC;
+  --papier: #FFFFFF;
+  --box: #F4ECE1;
+  --sand-dunkel: #F1E4D3;
+  --apricot: #F6D4B8;
+  --koralle: #E0614F;
+  --grau: #56636F;
+  --weiss: #FFFFFF;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  font-family: "Atkinson Hyperlegible", "Segoe UI", system-ui, sans-serif;
+  color: var(--ink);
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+::selection { background: var(--salbei); color: var(--ink); }
+
+h1, h2, h3 { font-weight: 700; color: var(--navy); }
+
+.icon {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.steckbrief { margin: 0; padding: 0; display: grid; }
+.steckbrief > div { display: grid; grid-template-columns: auto 1fr; column-gap: .7em; align-items: start; align-content: start; }
+.steckbrief svg { grid-row: span 2; align-self: center; width: 1.35em; height: 1.35em; color: var(--gruen-text); }
+.steckbrief dt { font-size: .74em; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--grau); line-height: 1.2; }
+.steckbrief dd { margin: .1em 0 0; line-height: 1.35; }
+
+.platzhalter { background: #FFE27A; outline: 1px dashed #A07800; color: #4A3A00; }
+
+.qr { background: transparent; }
+.qr img, .qr canvas { display: block; width: 100%; height: auto; }
+.qr-offen {
+  display: flex; align-items: center; justify-content: center; text-align: center;
+  background: #FFE27A; outline: 2px dashed #A07800; outline-offset: -2px;
+  color: #4A3A00; font-weight: 700; line-height: 1.2;
+}
